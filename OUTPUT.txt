@@ -1,0 +1,71 @@
+   XL =     1.0000 YL =      .5000RO =     1.0000RX =      .0000RY =      .0000ALFA =    30.0000T1 =      .0000T2 =      .0000WT =      .0000
+  NO. OF DIVISION IN X DIRECTION NXD =    2
+  NO. OF DIVISION IN Y DIRECTION NYD =    2
+  NO. OF LAYER IS  12
+   MATERIAL PROPERTIES ARE
+   1.380000000000000E+008  8960000.000000000000000   3.000000000000000E-001
+   1.947800000000000E-002   8.333000000000000E-004  7100000.000000000000000
+  7100000.000000000000000  3900000.000000000000000   0.000000000000000E+000
+   0.000000000000000E+000
+  THE NO. OF SPECIAL BOUNDRY CONDITION ARE =    0
+   WT =      .0000
+ NO OF ELMTS TO BE ELIMINATED FOR CUTOUT=          0
+ GLOBAL NO OF ELENTS TO BE ELIMIND FOR CUTOUT
+ 
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
+  NELM =    0 NNODE =   25 NT =  125 NBH =   65
